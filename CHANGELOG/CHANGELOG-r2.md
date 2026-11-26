@@ -59,7 +59,7 @@ Changes documented below are compared to version 0.2.0-rc.1.
 
 ### Breaking changes
 
-* N/A
+* Added the `429 TOO_MANY_REQUESTS` error response to the API definition by referencing `TooManyRequests429` from Commonalities r4.4. API consumers must be prepared to receive and handle this new error response (e.g. on spike arrest or quota policy enforcement) by @chinaunicomyangfan in https://github.com/camaraproject/SubscriptionStatus/pull/51
 
 ### Added
 
