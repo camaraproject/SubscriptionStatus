@@ -2,7 +2,7 @@ repository:
   repository_name: SubscriptionStatus
   release_tag: r2.2
   release_type: pre-release-rc
-  release_date: null
+  release_date: '2026-12-02T14:38:10Z'
   src_commit_sha: 6e4f327ad30c152e298947158b428dd91c7374a7
 apis:
 - api_name: subscription-status
