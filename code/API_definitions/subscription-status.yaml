@@ -1,6 +1,6 @@
 openapi: 3.0.3
 info:
-  title: SubscriptionStatus
+  title: Subscription Status
   description: |
     This API allows an API consumer to obtain the current mobile subscription status identified by a phone number, including Voice/SMS inbound, Voice/SMS outbound, and data service status.
 
@@ -193,16 +193,26 @@ components:
           type: string
           enum: [active, suspended]
           maxLength: 9
-          description: Status of inbound Voice/SMS services
+          description: |
+            Status of inbound Voice/SMS services.
+            - `active`: The end user can receive calls and SMS normally.
+            - `suspended`: The end user is blocked from receiving calls/SMS (e.g., due to account suspension).
         voiceSmsOut:
           type: string
           enum: [active, suspended]
           maxLength: 9
-          description: Status of outbound Voice/SMS services
+          description: |
+            Status of outbound Voice/SMS services.
+            - `active`: The end user can make calls and send SMS normally.
+            - `suspended`: The end user is blocked from initiating calls/SMS (e.g., due to unpaid bills or fraud restrictions).
         dataService:
           type: string
           enum: [active, suspended, throttled]
           maxLength: 9
-          description: Status of mobile data service
+          description: |
+            Status of mobile data service.
+            - `active`: Full-speed data access is enabled.
+            - `suspended`: Data service is completely disabled (e.g., due to contract expiration).
+            - `throttled`: Data service is available but speed is reduced (e.g., after exceeding usage limits).
     PhoneNumber:
       $ref: "../common/CAMARA_common.yaml#/components/schemas/PhoneNumber"
